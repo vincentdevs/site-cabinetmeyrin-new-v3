@@ -1,0 +1,86 @@
+/* new-6 Lumière: bright, warm and modern, palette 3 (Twilight Indigo, Neon Ice, Grey Olive). Bricolage Grotesque + Nunito Sans. */
+:root {
+  --c1: #2B3A67; --c2: #23FFED; --c3: #7C898B;
+  --bg: #FFFFFF; --fg: #22304F; --fg-2: #56637A; --head: #2B3A67;
+  --surf: #F2F6F6; --surf-2: #E2EEEE; --line: rgba(43, 58, 103, .14); --card: #FFFFFF;
+  --eyebrow: #5E6B6D; --num: #2B3A67; --focus: #2B3A67; --portrait-bg: #DDF7F5;
+  --btn-bg: #2B3A67; --btn-fg: #FFFFFF; --btn-hbg: #1E2A4F; --btn-hfg: #FFFFFF;
+  --btn2-bg: transparent; --btn2-fg: #2B3A67; --btn2-line: #2B3A67; --btn2-hbg: #2B3A67; --btn2-hfg: #FFFFFF;
+  --shadow: 0 20px 44px -26px rgba(43, 58, 103, .45);
+  --disp: "Bricolage Grotesque", system-ui, sans-serif; --sans: "Nunito Sans", system-ui, sans-serif;
+  --h-w: 800; --h-track: -0.025em; --h-lh: 1.02;
+  --r-s: 10px; --r-m: 18px; --r-l: 28px; --r-btn: 999px;
+  --body: 17.5px;
+}
+h1, h2, h3, h4 { font-variation-settings: "opsz" 96, "wdth" 100; }
+h1 { letter-spacing: -0.035em; }
+.ice { --bg: #DDF7F5; --surf: #FFFFFF; --surf-2: #C6F2EE; --line: rgba(43, 58, 103, .14); --card: #FFFFFF; --eyebrow: #2B3A67; background: var(--bg); }
+.tint { --bg: #F2F6F6; background: var(--bg); }
+.dark { --bg: #2B3A67; --surf: rgba(255,255,255,.07); --surf-2: rgba(255,255,255,.14); --card: rgba(255,255,255,.08); --eyebrow: #23FFED; --num: #23FFED; --line: rgba(255,255,255,.18);
+  --btn-bg: #23FFED; --btn-fg: #2B3A67; --btn-hbg: #fff; --btn-hfg: #2B3A67; }
+.dark .steps .num, .dark .vstep .num { color: #23FFED; }
+.btn { font-weight: 800; }
+.btn-top { --btn-bg: #2B3A67; }
+.urg-link::before { background: #23FFED; box-shadow: 0 0 0 4px rgba(35,255,237,.3); }
+.nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 #23FFED; }
+.top { background: rgba(255,255,255,.88); }
+/* split hero: text on indigo, photo on the right, ice accent */
+.ph-home { background: #2B3A67; min-height: 0; display: block; }
+.ph-home .ph-media { position: relative; inset: auto; z-index: 0; order: 2; height: 100%; }
+.ph-home .ph-media::after { background: linear-gradient(90deg, #2B3A67 0%, rgba(43,58,103,.6) 16%, rgba(43,58,103,.15) 40%, rgba(43,58,103,0) 60%), linear-gradient(0deg, rgba(43,58,103,.45), transparent 40%); }
+.ph-home .ph-wrap { display: grid; align-items: stretch; grid-template-columns: minmax(0, 46%) minmax(0, 54%); min-height: min(calc(100svh - var(--hh)), 800px); }
+.ph-home .ph-in { width: auto; margin: 0; padding-left: max(var(--pad), calc((100vw - var(--wrap)) / 2)); padding-right: 40px; align-self: center; }
+.ph-home .ph-txt { padding-block: clamp(56px, 8vw, 110px); max-width: 640px; }
+.ph-home h1 { font-size: clamp(40px, 4.6vw, 66px); max-width: 14ch; }
+.ph-home h1::after { content: ""; display: block; width: 72px; height: 6px; border-radius: 3px; background: #23FFED; margin-top: 26px; }
+.ph .eyebrow { color: #23FFED; }
+.ph .acts .btn { --btn-bg: #23FFED; --btn-fg: #2B3A67; --btn-hbg: #fff; --btn-hfg: #2B3A67; }
+.ph .acts .btn-line { --btn2-bg: rgba(255,255,255,.08); --btn2-fg: #fff; --btn2-line: rgba(255,255,255,.5); --btn2-hbg: #fff; --btn2-hfg: #2B3A67; }
+.ph-page .ph-media::after { background:
+  linear-gradient(96deg, rgba(43, 58, 103, .94) 0%, rgba(43, 58, 103, .78) 34%, rgba(43, 58, 103, .3) 64%, rgba(43, 58, 103, .08) 100%),
+  linear-gradient(180deg, rgba(43,58,103,.2), transparent 35%, rgba(43,58,103,.5) 100%); }
+.ph-page { background: #2B3A67; }
+.ph-person { background: #DDF7F5; }
+.ph-fig picture { border-radius: var(--r-l); background: #fff; }
+.strip { background: #fff; }
+.strip-in { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.fact dt { color: #2B3A67; }
+/* ice marks */
+.sec-head h2::after, .about-txt h2::after, .locs-txt h2::after, .visite-txt h2::after, .philo-h::after { content: ""; display: block; width: 56px; height: 6px; border-radius: 3px; background: #23FFED; margin-top: 18px; }
+.sec-head h2 { margin-bottom: 20px; }
+.hfam-n { background: #23FFED; color: #2B3A67; }
+.trust li { border-top: 0; background: var(--surf); border-radius: var(--r-l); padding: 28px 26px; }
+.tint .trust li, .ice .trust li { background: #fff; }
+.trust .n { color: #2B3A67; background: #DDF7F5; display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; font-family: var(--sans); font-size: 14px; letter-spacing: 0; }
+.care-list li a { border-radius: var(--r-m); }
+.care-list li a:hover { background: #DDF7F5; }
+.thc-pic { border-radius: var(--r-l); background: linear-gradient(180deg, #DDF7F5, #C6F2EE); }
+.team-row .disc, .portraits:not(.portraits-side) .disc { background: #DDF7F5; }
+.loc-tag { background: #2B3A67; color: #fff; }
+.visite.dark { background: #2B3A67; }
+.visite.dark .steps li { border-color: rgba(255,255,255,.16); }
+.visite.dark .link { color: #fff; }
+.close { background: #2B3A67; }
+.close .btn { --btn-bg: #23FFED; --btn-fg: #2B3A67; }
+.post a { border-radius: var(--r-l); }
+.post-k { color: #2B3A67; }
+.faq-list summary::after { background-color: #DDF7F5; border: 0; background-image: linear-gradient(currentColor, currentColor), linear-gradient(currentColor, currentColor); }
+.foot { background: #2B3A67; }
+.foot-h { color: #23FFED; }
+.menu { background: #2B3A67; }
+.menu-acts .btn { --btn-bg: #23FFED; --btn-fg: #2B3A67; }
+.dock { background: rgba(43,58,103,.94); }
+.dock .dock-main { background: #23FFED; color: #2B3A67; }
+.eyebrow, .trust-h, .foot-h, .post-k, .fact dt, .side-h, .urg-k, .vstep-k, .team-home-label { font-weight: 800; letter-spacing: .1em; font-size: 12.5px; }
+.ph-txt h1 { text-shadow: 0 2px 24px rgba(0,0,0,.2); }
+.choice input:checked + span { background: #2B3A67; }
+.fam-line { font-weight: 700; color: #2B3A67; }
+.vital-in > div { border-left-color: #23FFED; }
+.check li::before { border-color: #2B3A67; }
+@media (max-width: 900px) {
+  .ph-home .ph-wrap { grid-template-columns: 1fr; min-height: 0; }
+  .ph-home .ph-media { order: 0; height: 56vw; max-height: 420px; }
+  .ph-home .ph-media::after { background: linear-gradient(0deg, #2B3A67 0%, rgba(43,58,103,.2) 40%, transparent 70%); }
+  .ph-home .ph-in { padding-left: var(--pad); padding-right: var(--pad); }
+  .ph-home .ph-txt { padding-top: 12px; }
+}
