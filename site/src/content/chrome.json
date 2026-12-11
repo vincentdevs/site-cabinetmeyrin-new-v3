@@ -1,0 +1,426 @@
+{
+ "fr": {
+  "lang": "fr",
+  "skip": "Aller au contenu",
+  "home_label": "Cabinet Dentaire, Accueil",
+  "logo_alt": "Cabinet Dentaire Meyrin",
+  "nav": [
+   {
+    "label": "Accueil",
+    "href": "@/"
+   },
+   {
+    "label": "Soins",
+    "href": "@/soins/",
+    "sub": [
+     {
+      "label": "Prévenir",
+      "href": "@/soins/prevenir/"
+     },
+     {
+      "label": "Soigner",
+      "href": "@/soins/soigner/"
+     },
+     {
+      "label": "Restaurer",
+      "href": "@/soins/restaurer/"
+     },
+     {
+      "label": "Harmoniser",
+      "href": "@/soins/harmoniser/"
+     },
+     {
+      "label": "Tous les soins",
+      "href": "@/soins/"
+     }
+    ]
+   },
+   {
+    "label": "Cabinets",
+    "href": "@/cabinets/",
+    "sub": [
+     {
+      "label": "Meyrin",
+      "href": "@/cabinets/meyrin/"
+     },
+     {
+      "label": "Nyon",
+      "href": "@/cabinets/nyon/"
+     },
+     {
+      "label": "Les deux cabinets",
+      "href": "@/cabinets/"
+     }
+    ]
+   },
+   {
+    "label": "Équipe",
+    "href": "@/equipe/"
+   },
+   {
+    "label": "Blog",
+    "href": "@/blog/"
+   },
+   {
+    "label": "Contact",
+    "href": "@/contact/"
+   }
+  ],
+  "nav_label": "Navigation",
+  "urg": {
+   "label": "Urgences",
+   "href": "@/urgences/"
+  },
+  "book": {
+   "label": "Prendre rendez-vous",
+   "href": "https://rdv.dentagest.ch/fr/"
+  },
+  "search_label": "Rechercher",
+  "burger_label": "Ouvrir le menu",
+  "lang_label": "Langue / Language",
+  "other_lang": {
+   "code": "EN",
+   "href": "@/en/",
+   "name": "English"
+  },
+  "menu_links": [
+   {
+    "label": "Formulaire patient",
+    "href": "@/formulaire/"
+   },
+   {
+    "label": "Appeler le 022 320 19 19",
+    "href": "tel:+41223201919"
+   },
+   {
+    "label": "English",
+    "href": "@/en/"
+   }
+  ],
+  "menu_info": "Place de la Diversité 1, 1217 Meyrin<br/>Lundi au vendredi, 8h à 18h30",
+  "search": {
+   "title": "Rechercher",
+   "placeholder": "Un soin, une personne, une page…",
+   "hint": "Tapez pour chercher dans les soins, l’équipe et les pages.",
+   "none": "Aucun résultat. Essayez « implant », « enfant » ou « horaires ».",
+   "close": "Fermer"
+  },
+  "dock": [
+   {
+    "label": "Appeler",
+    "href": "tel:+41223201919",
+    "main": false
+   },
+   {
+    "label": "Prendre rendez-vous",
+    "href": "https://rdv.dentagest.ch/fr/",
+    "main": true
+   },
+   {
+    "label": "Itinéraire",
+    "href": "@/cabinets/",
+    "main": false
+   }
+  ],
+  "dock_label": "Accès rapides",
+  "foot": {
+   "hook": "Un cabinet dentaire où l’on soigne comme on aimerait être soigné.",
+   "about": "Médecine dentaire générale, chirurgie orale, implantologie et hygiène dentaire, par une seule équipe.",
+   "cols": [
+    {
+     "h": "Soins",
+     "items": [
+      {
+       "label": "Prévenir",
+       "href": "@/soins/prevenir/"
+      },
+      {
+       "label": "Soigner",
+       "href": "@/soins/soigner/"
+      },
+      {
+       "label": "Restaurer",
+       "href": "@/soins/restaurer/"
+      },
+      {
+       "label": "Harmoniser",
+       "href": "@/soins/harmoniser/"
+      },
+      {
+       "label": "Urgences",
+       "href": "@/urgences/"
+      }
+     ]
+    },
+    {
+     "h": "Le cabinet",
+     "items": [
+      {
+       "label": "L’équipe",
+       "href": "@/equipe/"
+      },
+      {
+       "label": "Première visite",
+       "href": "@/premiere-visite/"
+      },
+      {
+       "label": "Meyrin",
+       "href": "@/cabinets/meyrin/"
+      },
+      {
+       "label": "Nyon",
+       "href": "@/cabinets/nyon/"
+      },
+      {
+       "label": "Formulaire patient",
+       "href": "@/formulaire/"
+      },
+      {
+       "label": "Blog",
+       "href": "@/blog/"
+      },
+      {
+       "label": "Contact",
+       "href": "@/contact/"
+      }
+     ]
+    },
+    {
+     "h": "Meyrin",
+     "items": [
+      {
+       "label": "Place de la Diversité 1, 1217 Meyrin",
+       "href": null
+      },
+      {
+       "label": "Lundi au vendredi, 8h à 18h30",
+       "href": null
+      },
+      {
+       "label": "022 320 19 19",
+       "href": "tel:+41223201919"
+      },
+      {
+       "label": "info.cabinetmeyrin@gmail.com",
+       "href": "mailto:info.cabinetmeyrin@gmail.com"
+      }
+     ]
+    }
+   ],
+   "legal": "Cabinet Dentaire Meyrin. Les informations de ce site vous aident à préparer un rendez-vous. Seul un examen permet de savoir quel soin vous convient. <a href=\"@/mentions-legales/\">Informations légales</a>"
+  },
+  "main_id": "contenu"
+ },
+ "en": {
+  "lang": "en",
+  "skip": "Skip to content",
+  "home_label": "Cabinet Dentaire, Home",
+  "logo_alt": "Cabinet Dentaire Meyrin",
+  "nav": [
+   {
+    "label": "Home",
+    "href": "@/en/"
+   },
+   {
+    "label": "Treatments",
+    "href": "@/en/soins/",
+    "sub": [
+     {
+      "label": "Prevent",
+      "href": "@/en/soins/prevenir/"
+     },
+     {
+      "label": "Treat",
+      "href": "@/en/soins/soigner/"
+     },
+     {
+      "label": "Restore",
+      "href": "@/en/soins/restaurer/"
+     },
+     {
+      "label": "Smile aesthetics",
+      "href": "@/en/soins/harmoniser/"
+     },
+     {
+      "label": "All treatments",
+      "href": "@/en/soins/"
+     }
+    ]
+   },
+   {
+    "label": "Practices",
+    "href": "@/en/cabinets/",
+    "sub": [
+     {
+      "label": "Meyrin",
+      "href": "@/en/cabinets/meyrin/"
+     },
+     {
+      "label": "Nyon",
+      "href": "@/en/cabinets/nyon/"
+     },
+     {
+      "label": "Both practices",
+      "href": "@/en/cabinets/"
+     }
+    ]
+   },
+   {
+    "label": "Team",
+    "href": "@/en/equipe/"
+   },
+   {
+    "label": "Blog",
+    "href": "@/en/blog/"
+   },
+   {
+    "label": "Contact",
+    "href": "@/en/contact/"
+   }
+  ],
+  "nav_label": "Navigation",
+  "urg": {
+   "label": "Emergencies",
+   "href": "@/en/urgences/"
+  },
+  "book": {
+   "label": "Book an appointment",
+   "href": "https://rdv.dentagest.ch/fr/"
+  },
+  "search_label": "Search",
+  "burger_label": "Open menu",
+  "lang_label": "Langue / Language",
+  "other_lang": {
+   "code": "FR",
+   "href": "@/",
+   "name": "Français"
+  },
+  "menu_links": [
+   {
+    "label": "Patient form",
+    "href": "@/en/formulaire/"
+   },
+   {
+    "label": "Call 022 320 19 19",
+    "href": "tel:+41223201919"
+   },
+   {
+    "label": "Français",
+    "href": "@/"
+   }
+  ],
+  "menu_info": "Place de la Diversité 1, 1217 Meyrin<br/>Monday to Friday, 8am to 6.30pm",
+  "search": {
+   "title": "Search",
+   "placeholder": "A treatment, a person, a page…",
+   "hint": "Type to search treatments, the team and pages.",
+   "none": "No result. Try “implant”, “child” or “hours”.",
+   "close": "Close"
+  },
+  "dock": [
+   {
+    "label": "Call",
+    "href": "tel:+41223201919",
+    "main": false
+   },
+   {
+    "label": "Book an appointment",
+    "href": "https://rdv.dentagest.ch/fr/",
+    "main": true
+   },
+   {
+    "label": "Directions",
+    "href": "@/en/cabinets/",
+    "main": false
+   }
+  ],
+  "dock_label": "Quick actions",
+  "foot": {
+   "hook": "A dental practice where we treat you the way we’d like to be treated.",
+   "about": "General dentistry, oral surgery, implantology and dental hygiene, by one team.",
+   "cols": [
+    {
+     "h": "Treatments",
+     "items": [
+      {
+       "label": "Prevent",
+       "href": "@/en/soins/prevenir/"
+      },
+      {
+       "label": "Treat",
+       "href": "@/en/soins/soigner/"
+      },
+      {
+       "label": "Restore",
+       "href": "@/en/soins/restaurer/"
+      },
+      {
+       "label": "Smile aesthetics",
+       "href": "@/en/soins/harmoniser/"
+      },
+      {
+       "label": "Emergencies",
+       "href": "@/en/urgences/"
+      }
+     ]
+    },
+    {
+     "h": "The practice",
+     "items": [
+      {
+       "label": "The team",
+       "href": "@/en/equipe/"
+      },
+      {
+       "label": "First visit",
+       "href": "@/en/premiere-visite/"
+      },
+      {
+       "label": "Meyrin",
+       "href": "@/en/cabinets/meyrin/"
+      },
+      {
+       "label": "Nyon",
+       "href": "@/en/cabinets/nyon/"
+      },
+      {
+       "label": "Patient form",
+       "href": "@/en/formulaire/"
+      },
+      {
+       "label": "Blog",
+       "href": "@/en/blog/"
+      },
+      {
+       "label": "Contact",
+       "href": "@/en/contact/"
+      }
+     ]
+    },
+    {
+     "h": "Meyrin",
+     "items": [
+      {
+       "label": "Place de la Diversité 1, 1217 Meyrin",
+       "href": null
+      },
+      {
+       "label": "Monday to Friday, 8am to 6.30pm",
+       "href": null
+      },
+      {
+       "label": "022 320 19 19",
+       "href": "tel:+41223201919"
+      },
+      {
+       "label": "info.cabinetmeyrin@gmail.com",
+       "href": "mailto:info.cabinetmeyrin@gmail.com"
+      }
+     ]
+    }
+   ],
+   "legal": "Cabinet Dentaire Meyrin. The information on this site helps you prepare an appointment. Only an examination can tell which treatment suits you. <a href=\"@/en/mentions-legales/\">Legal notice</a>"
+  },
+  "main_id": "contenu"
+ }
+}

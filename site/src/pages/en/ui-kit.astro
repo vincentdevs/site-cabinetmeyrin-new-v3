@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro';
+import { UiKit } from '../../components/UiKit';
+import { UI, theme } from '../../lib/site';
+const lang = 'en';
+const page = { lang, path: lang === 'en' ? 'en/ui-kit/' : 'ui-kit/', alt: { fr: '@/ui-kit/', en: '@/en/ui-kit/' }, title: `${UI[lang].uiKit} · ${theme.name}`, description: theme.tagline[lang], jsonld: [], og_photo: null, hero: {}, sections: [] };
+---
+<Base page={page}><UiKit lang={lang} /></Base>

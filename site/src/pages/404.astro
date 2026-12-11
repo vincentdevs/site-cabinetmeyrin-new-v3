@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import { pages } from '../lib/site';
+import { Hero } from '../components/Hero';
+const page = pages.find((p) => p.path === '404.html');
+---
+<Base page={page}>
+  <Hero page={page} />
+</Base>

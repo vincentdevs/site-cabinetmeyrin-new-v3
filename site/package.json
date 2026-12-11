@@ -1,0 +1,23 @@
+{
+  "name": "cabinet-dentaire-meyrin-site",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "description": "Astro + React design system for the Cabinet Dentaire Meyrin website. One source, three themed builds (new-4 Rivage, new-5 Nuit, new-6 Lumière).",
+  "scripts": {
+    "extract": "python3 scripts/extract.py",
+    "dev": "THEME=${THEME:-rivage} astro dev",
+    "build:rivage": "THEME=rivage astro build",
+    "build:nuit": "THEME=nuit astro build",
+    "build:lumiere": "THEME=lumiere astro build",
+    "build": "bash scripts/build-all.sh"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.10",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "astro": "^7.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
