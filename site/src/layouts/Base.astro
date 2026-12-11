@@ -1,0 +1,56 @@
+---
+import '../ds/tokens.css';
+import '../ds/base.css';
+import '../ds/components.css';
+import { theme, u, abs, fontFaces, ASSETS, DOMAIN, chrome, photoAttrs, photos } from '../lib/site';
+import { Header, Footer, Dock } from '../components/Chrome';
+
+interface Props { page: any }
+const { page } = Astro.props;
+const lang: 'fr' | 'en' = page.lang;
+const c = chrome[lang];
+const path = page.path === '404.html' ? '404.html' : page.path;
+const canonical = abs(path);
+const current = u('@/' + page.path);
+const altLang = lang === 'fr' ? 'en' : 'fr';
+const altHref = page.alt?.[altLang] || (altLang === 'en' ? '@/en/' : '@/');
+const og = page.og_photo && photos[page.og_photo] ? `${DOMAIN}${photoAttrs(page.og_photo).src.replace(/^\//, '')}` : `${DOMAIN}assets/img/photos/${theme.homeHero}-960.jpg`;
+const jsonld = (page.jsonld || []).map((j: string) => j.replace(/@@\//g, DOMAIN).replace(/@\//g, `${DOMAIN}${theme.dir}/`));
+const isFormPage = /formulaire\/$/.test(page.path);
+---
+<!doctype html>
+<html lang={lang === 'en' ? 'en-GB' : 'fr-CH'} data-theme={theme.id}>
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{page.title}</title>
+<meta name="description" content={page.description}>
+<link rel="canonical" href={canonical}>
+<meta name="theme-color" content={theme.themeColor}>
+<meta property="og:type" content="website">
+<meta property="og:locale" content={lang === 'en' ? 'en_GB' : 'fr_CH'}>
+<meta property="og:title" content={page.title}>
+<meta property="og:description" content={page.description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={og}>
+<meta name="twitter:card" content="summary_large_image">
+{page.alt?.fr && <link rel="alternate" hreflang="fr" href={abs(page.alt.fr.slice(2))}>}
+{page.alt?.en && <link rel="alternate" hreflang="en" href={abs(page.alt.en.slice(2))}>}
+{page.alt?.fr && <link rel="alternate" hreflang="x-default" href={abs(page.alt.fr.slice(2))}>}
+<link rel="icon" href={u('@/favicon.svg')} type="image/svg+xml">
+{theme.preload.map((f) => <link rel="preload" href={`${ASSETS}fonts/${f}`} as="font" type="font/woff2" crossorigin>)}
+<style set:html={fontFaces()}></style>
+{jsonld.map((j: string) => <script type="application/ld+json" set:html={j}></script>)}
+</head>
+<body class={isFormPage ? 'page-form' : ''}>
+<a class="skip" href={`#${c.main_id || 'contenu'}`}>{c.skip}</a>
+<Header lang={lang} current={current} altHref={altHref} />
+<Dock lang={lang} />
+<main id={c.main_id || 'contenu'} class="main">
+  <slot />
+</main>
+<Footer lang={lang} />
+<script src="../scripts/site.js"></script>
+</body>
+</html>

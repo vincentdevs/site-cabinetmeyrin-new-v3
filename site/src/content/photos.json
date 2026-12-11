@@ -1,0 +1,640 @@
+{
+"fauteuil-pret": {
+"dir": "photos",
+"w": 2400,
+"h": 1911,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"radio-panoramique": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"accueil": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"comprendre-soins": {
+"dir": "photos",
+"w": 2400,
+"h": 1500,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"consultation": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"equipe-lac-nuit": {
+"dir": "photos",
+"w": 1600,
+"h": 900,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"salle-attente": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"salle-vide-large": {
+"dir": "photos",
+"w": 2400,
+"h": 960,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"soin-duo": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"salle-bordeaux": {
+"dir": "photos",
+"w": 2400,
+"h": 1921,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"examen-loupes-large": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"radio-expliquee": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"sterilisation-fenetre": {
+"dir": "photos",
+"w": 2400,
+"h": 1891,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"fauteuil-lumiere": {
+"dir": "photos",
+"w": 1600,
+"h": 2045,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"examen-loupes": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"sterilisation": {
+"dir": "photos",
+"w": 2400,
+"h": 1920,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"hygieniste-large": {
+"dir": "photos",
+"w": 2400,
+"h": 960,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"radio-vue-large": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"famille-prevenir": {
+"dir": "photos",
+"w": 960,
+"h": 960,
+"sizes": [
+480,
+960
+],
+"ext": "jpg"
+},
+"famille-restaurer": {
+"dir": "photos",
+"w": 960,
+"h": 960,
+"sizes": [
+480,
+960
+],
+"ext": "jpg"
+},
+"accueil-formulaire": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"echange-patient": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"famille-soigner": {
+"dir": "photos",
+"w": 960,
+"h": 960,
+"sizes": [
+480,
+960
+],
+"ext": "jpg"
+},
+"dessins-mur-large": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"radio-sourire-large": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"dessins-mur": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"soin-assistante": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"controle-hygieniste": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"soin-large": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"examen-masque": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"attente-dessins-large": {
+"dir": "photos",
+"w": 2400,
+"h": 960,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"examen-fauteuil": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"salle-soins-vitre": {
+"dir": "photos",
+"w": 2400,
+"h": 1905,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"famille-harmoniser": {
+"dir": "photos",
+"w": 960,
+"h": 960,
+"sizes": [
+480,
+960
+],
+"ext": "jpg"
+},
+"hygiene": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"salle-soins-panoramique": {
+"dir": "photos",
+"w": 2400,
+"h": 1791,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"salle-soins-meyrin": {
+"dir": "photos",
+"w": 2400,
+"h": 1920,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"soin-loupes": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"equipe-lac": {
+"dir": "photos",
+"w": 1600,
+"h": 900,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"explication-bureau-large": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"equipe-fauteuil-large": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"soin-duo-fenetre": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"equipe-panorama": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"explication-dessin-large": {
+"dir": "photos",
+"w": 2400,
+"h": 961,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"instruments": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"equipe-fauteuil-blog": {
+"dir": "photos",
+"w": 2400,
+"h": 1265,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"consultation-equipe": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"equipe-groupe": {
+"dir": "photos",
+"w": 2400,
+"h": 1600,
+"sizes": [
+480,
+960,
+1600,
+2400
+],
+"ext": "jpg"
+},
+"soin-precis": {
+"dir": "photos",
+"w": 1600,
+"h": 2400,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"salle-turquoise": {
+"dir": "stock",
+"w": 1600,
+"h": 1066,
+"sizes": [
+480,
+960,
+1600
+],
+"ext": "jpg"
+},
+"victor-palmen": {
+"dir": "team",
+"w": 960,
+"h": 1200,
+"sizes": [
+480,
+960
+],
+"ext": "png"
+},
+"luana": {
+"dir": "team",
+"w": 960,
+"h": 1200,
+"sizes": [
+480,
+960
+],
+"ext": "png"
+},
+"cilien-prieu": {
+"dir": "team",
+"w": 960,
+"h": 1200,
+"sizes": [
+480,
+960
+],
+"ext": "png"
+},
+"edouard-di-donna": {
+"dir": "team",
+"w": 960,
+"h": 1200,
+"sizes": [
+480,
+960
+],
+"ext": "png"
+},
+"juliana": {
+"dir": "team",
+"w": 960,
+"h": 1200,
+"sizes": [
+480,
+960
+],
+"ext": "png"
+},
+"zainne": {
+"dir": "team",
+"w": 960,
+"h": 1200,
+"sizes": [
+480,
+960
+],
+"ext": "png"
+}
+}

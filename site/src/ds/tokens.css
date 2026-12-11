@@ -1,0 +1,84 @@
+/* Design tokens. One set of semantic variables, three brand themes.
+   Every theme keeps text on background at 4.5:1 or better; photos are never covered by text. */
+:root {
+  --wrap: 1200px;
+  --pad: clamp(20px, 4vw, 40px);
+  --sec: clamp(56px, 8vw, 112px);
+  --gap: clamp(20px, 3vw, 40px);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --t: 220ms;
+  --shadow: 0 1px 2px rgba(10, 20, 35, .06), 0 12px 32px -12px rgba(10, 20, 35, .18);
+  --shadow-lg: 0 2px 4px rgba(10, 20, 35, .06), 0 28px 60px -20px rgba(10, 20, 35, .28);
+}
+
+/* Rivage: cream paper, deep navy, slate blue. Editorial serif. */
+[data-theme="rivage"] {
+  color-scheme: light;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --w-display: 500;
+  --track: -0.015em;
+  --r: 8px; --r-lg: 14px; --r-pill: 999px;
+  --bg: #F5F0E7; --bg-2: #ECE4D4; --surface: #FFFCF6;
+  --ink: #12263A; --ink-2: #2E4661; --muted: #4F6378; --line: rgba(18, 38, 58, .16);
+  --brand: #12263A; --accent: #748FA9; --accent-soft: #DCE4EC; --accent-ink: #12263A;
+  --link: #3A5470; --focus: #435C75;
+  --dark: #12263A; --dark-2: #1C364F; --on-dark: #F5F0E7; --on-dark-2: #D5DEE7; --on-dark-muted: #B4C2D0;
+  --btn-bg: #12263A; --btn-ink: #F5F0E7; --btn-hover: #1C364F;
+  --num: #748FA9;
+  --portrait-bg: #E3E9EF;
+}
+/* Nuit: deep night blue, mint signal, steel blue. Crisp geometric sans. */
+[data-theme="nuit"] {
+  color-scheme: dark;
+  --font-display: "Sora", system-ui, sans-serif;
+  --font-text: "Manrope", system-ui, sans-serif;
+  --w-display: 700;
+  --track: -0.02em;
+  --r: 14px; --r-lg: 22px; --r-pill: 999px;
+  --bg: #0F1F31; --bg-2: #15293E; --surface: #1B344D;
+  --ink: #EEF4F8; --ink-2: #D3DEE8; --muted: #A9BBCB; --line: rgba(238, 244, 248, .14);
+  --brand: #2ED9A8; --accent: #2ED9A8; --accent-soft: rgba(46, 217, 168, .16); --accent-ink: #EEF4F8;
+  --link: #8DEBD0; --focus: #2ED9A8;
+  --dark: #08131E; --dark-2: #0F1F31; --on-dark: #EEF4F8; --on-dark-2: #D3DEE8; --on-dark-muted: #A9BBCB;
+  --btn-bg: #2ED9A8; --btn-ink: #06261C; --btn-hover: #5BE4BD;
+  --num: #2ED9A8;
+  --steel: #508AA8;
+  --portrait-bg: #22405C;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 14px 36px -12px rgba(0, 0, 0, .5);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, .3), 0 30px 70px -20px rgba(0, 0, 0, .6);
+}
+/* Lumière: warm sand, indigo, aqua highlight. Rounded, bright, friendly. */
+[data-theme="lumiere"] {
+  color-scheme: light;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text: "Nunito Sans", system-ui, sans-serif;
+  --w-display: 800;
+  --track: -0.025em;
+  --r: 18px; --r-lg: 28px; --r-pill: 999px;
+  --bg: #F7F3EC; --bg-2: #E4F5F3; --surface: #FFFFFF;
+  --ink: #1F2B4D; --ink-2: #2B3A67; --muted: #596470; --line: rgba(43, 58, 103, .14);
+  --brand: #2B3A67; --accent: #23FFED; --accent-soft: #CFFAF6; --accent-ink: #1F2B4D;
+  --link: #2B3A67; --focus: #2B3A67;
+  --dark: #2B3A67; --dark-2: #36487E; --on-dark: #FFFFFF; --on-dark-2: #E3E8F5; --on-dark-muted: #C4CDE6;
+  --btn-bg: #2B3A67; --btn-ink: #FFFFFF; --btn-hover: #36487E;
+  --num: #2B3A67;
+  --portrait-bg: #E4F5F3;
+}
+
+/* Tones: a band remaps the semantic tokens so every component works on it unchanged. */
+.tone-tint { --bg: var(--bg-2); }
+[data-theme="rivage"] .tone-tint { --surface: #FFFCF6; }
+[data-theme="nuit"] .tone-tint { --surface: #1F3B57; }
+[data-theme="lumiere"] .tone-tint { --surface: #FFFFFF; }
+.tone-dark {
+  --bg: var(--dark); --bg-2: var(--dark-2); --surface: var(--dark-2);
+  --ink: var(--on-dark); --ink-2: var(--on-dark-2); --muted: var(--on-dark-muted);
+  --line: rgba(255, 255, 255, .18); --link: var(--on-dark);
+  --btn-bg: var(--on-dark); --btn-ink: var(--dark); --btn-hover: #ffffff; --focus: var(--on-dark);
+  --accent-soft: rgba(255, 255, 255, .12); --accent-ink: var(--on-dark); --num: var(--accent);
+  color-scheme: dark;
+}
+[data-theme="rivage"] .tone-dark { --num: #9DB3C8; }
+[data-theme="nuit"] .tone-dark { --btn-bg: #2ED9A8; --btn-ink: #06261C; --btn-hover: #5BE4BD; }
+[data-theme="lumiere"] .tone-dark { --btn-bg: #23FFED; --btn-ink: #1F2B4D; --btn-hover: #7AFFF5; --accent-soft: rgba(35, 255, 237, .16); }
